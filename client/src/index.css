@@ -1,0 +1,23 @@
+@import "@fontsource-variable/inter";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --color-cream: #f4f4ee;
+  --color-ink: #151c17;
+  --color-brand: #c2501f;
+  --color-leaf: #2f6b3c;
+  --color-lime: #c8d62b;
+  --color-banner: #e57373;
+}
+
+@layer base {
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
